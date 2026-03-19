@@ -2,6 +2,7 @@ package lab1.app;
 
 import lab1.graph.DirectedGraph;
 import lab1.io.TextFileLoader;
+import lab1.service.GraphRenderer;
 import lab1.service.TextGraphService;
 
 import java.io.IOException;
@@ -11,15 +12,17 @@ import java.util.Scanner;
 public class TextGraphApplication {
     private final TextGraphService graphService;
     private final TextFileLoader fileLoader;
+    private final GraphRenderer graphRenderer;
     private DirectedGraph graph;
 
     public TextGraphApplication() {
-        this(new TextGraphService(), new TextFileLoader());
+        this(new TextGraphService(), new TextFileLoader(), new GraphRenderer());
     }
 
-    public TextGraphApplication(TextGraphService graphService, TextFileLoader fileLoader) {
+    public TextGraphApplication(TextGraphService graphService, TextFileLoader fileLoader, GraphRenderer graphRenderer) {
         this.graphService = graphService;
         this.fileLoader = fileLoader;
+        this.graphRenderer = graphRenderer;
     }
 
     public static void main(String[] args) {
@@ -30,6 +33,7 @@ public class TextGraphApplication {
             System.out.println("Graph loaded successfully.");
             System.out.println("Words: " + application.getGraph().size());
             System.out.println("Edges: " + application.getGraph().edgeCount());
+            application.showDirectedGraph(application.getGraph());
         } catch (IOException exception) {
             System.err.println("Failed to read input file: " + exception.getMessage());
         }
@@ -51,7 +55,7 @@ public class TextGraphApplication {
     }
 
     public void showDirectedGraph(DirectedGraph directedGraph) {
-        throw new UnsupportedOperationException("Stage 2 not implemented yet.");
+        System.out.println(graphRenderer.render(directedGraph));
     }
 
     public String queryBridgeWords(String word1, String word2) {
@@ -74,4 +78,3 @@ public class TextGraphApplication {
         throw new UnsupportedOperationException("Stage 7 not implemented yet.");
     }
 }
-

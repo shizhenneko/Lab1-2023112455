@@ -7,6 +7,7 @@ public class TestMain {
         List<TestCase> tests = List.of(
                 new TextNormalizerTest(),
                 new GraphBuilderTest(),
+                new GraphRendererTest(),
                 new Stage1IntegrationTest()
         );
 
