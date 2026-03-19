@@ -65,12 +65,10 @@ public class PageRankService {
     }
 
     private void distributeSinkScore(DirectedGraph graph, String source, double score, Map<String, Double> next) {
-        int recipients = Math.max(1, graph.size() - 1);
+        int recipients = Math.max(1, graph.size());
         for (String word : graph.getWords()) {
-            if (!word.equals(source) || recipients == 1) {
-                double contribution = DAMPING * score / recipients;
-                next.put(word, next.get(word) + contribution);
-            }
+            double contribution = DAMPING * score / recipients;
+            next.put(word, next.get(word) + contribution);
         }
     }
 

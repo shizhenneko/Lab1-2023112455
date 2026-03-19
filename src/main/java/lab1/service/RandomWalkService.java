@@ -29,7 +29,7 @@ public class RandomWalkService {
         List<String> words = new ArrayList<>(graph.getWords());
         String current = words.get(random.nextInt(words.size()));
         List<String> visitedNodes = new ArrayList<>();
-        Set<String> visitedEdges = new LinkedHashSet<>();
+        Set<Edge> visitedEdges = new LinkedHashSet<>();
         visitedNodes.add(current);
 
         while (true) {
@@ -40,11 +40,12 @@ public class RandomWalkService {
 
             List<String> candidates = new ArrayList<>(outgoing.keySet());
             String next = candidates.get(random.nextInt(candidates.size()));
-            String edgeKey = current + "->" + next;
-            visitedNodes.add(next);
-            if (!visitedEdges.add(edgeKey)) {
+            Edge edge = new Edge(current, next);
+            if (visitedEdges.contains(edge)) {
                 break;
             }
+            visitedEdges.add(edge);
+            visitedNodes.add(next);
             current = next;
         }
 
@@ -63,5 +64,7 @@ public class RandomWalkService {
             throw new IllegalStateException("Failed to write random walk output.", exception);
         }
     }
-}
 
+    private record Edge(String from, String to) {
+    }
+}

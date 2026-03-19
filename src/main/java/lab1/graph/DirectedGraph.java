@@ -37,6 +37,12 @@ public class DirectedGraph {
         return adjacency.getOrDefault(from, Collections.emptyMap()).getOrDefault(to, 0);
     }
 
+    public int getOutgoingWeightSum(String word) {
+        return adjacency.getOrDefault(word, Collections.emptyMap()).values().stream()
+                .mapToInt(Integer::intValue)
+                .sum();
+    }
+
     public int size() {
         return adjacency.size();
     }
@@ -45,4 +51,3 @@ public class DirectedGraph {
         return adjacency.values().stream().mapToInt(Map::size).sum();
     }
 }
-
