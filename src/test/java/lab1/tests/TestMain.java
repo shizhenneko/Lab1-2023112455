@@ -11,7 +11,9 @@ public class TestMain {
                 new Stage1IntegrationTest(),
                 new BridgeWordServiceTest(),
                 new NewTextGeneratorTest(),
-                new BridgeIntegrationTest()
+                new BridgeIntegrationTest(),
+                new ShortestPathServiceTest(),
+                new ShortestPathIntegrationTest()
         );
 
         int passed = 0;

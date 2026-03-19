@@ -5,6 +5,7 @@ import lab1.io.TextFileLoader;
 import lab1.service.BridgeWordService;
 import lab1.service.GraphRenderer;
 import lab1.service.NewTextGenerator;
+import lab1.service.ShortestPathService;
 import lab1.service.TextGraphService;
 
 import java.io.IOException;
@@ -18,6 +19,7 @@ public class TextGraphApplication {
     private final GraphRenderer graphRenderer;
     private final BridgeWordService bridgeWordService;
     private final NewTextGenerator newTextGenerator;
+    private final ShortestPathService shortestPathService;
     private DirectedGraph graph;
 
     public TextGraphApplication() {
@@ -26,7 +28,8 @@ public class TextGraphApplication {
                 new TextFileLoader(),
                 new GraphRenderer(),
                 new BridgeWordService(),
-                new NewTextGenerator(new BridgeWordService(), new Random())
+                new NewTextGenerator(new BridgeWordService(), new Random()),
+                new ShortestPathService()
         );
     }
 
@@ -35,13 +38,15 @@ public class TextGraphApplication {
             TextFileLoader fileLoader,
             GraphRenderer graphRenderer,
             BridgeWordService bridgeWordService,
-            NewTextGenerator newTextGenerator
+            NewTextGenerator newTextGenerator,
+            ShortestPathService shortestPathService
     ) {
         this.graphService = graphService;
         this.fileLoader = fileLoader;
         this.graphRenderer = graphRenderer;
         this.bridgeWordService = bridgeWordService;
         this.newTextGenerator = newTextGenerator;
+        this.shortestPathService = shortestPathService;
     }
 
     public static void main(String[] args) {
@@ -86,7 +91,7 @@ public class TextGraphApplication {
     }
 
     public String calcShortestPath(String word1, String word2) {
-        throw new UnsupportedOperationException("Stage 5 not implemented yet.");
+        return shortestPathService.calculateShortestPath(graph, word1, word2);
     }
 
     public Double calPageRank(String word) {
