@@ -15,7 +15,9 @@ public class TestMain {
                 new ShortestPathServiceTest(),
                 new ShortestPathIntegrationTest(),
                 new PageRankServiceTest(),
-                new PageRankIntegrationTest()
+                new PageRankIntegrationTest(),
+                new RandomWalkServiceTest(),
+                new RandomWalkIntegrationTest()
         );
 
         int passed = 0;

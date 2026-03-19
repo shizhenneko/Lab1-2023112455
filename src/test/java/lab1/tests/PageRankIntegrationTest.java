@@ -6,6 +6,7 @@ import lab1.service.BridgeWordService;
 import lab1.service.GraphRenderer;
 import lab1.service.NewTextGenerator;
 import lab1.service.PageRankService;
+import lab1.service.RandomWalkService;
 import lab1.service.ShortestPathService;
 import lab1.service.TextGraphService;
 
@@ -27,7 +28,8 @@ public class PageRankIntegrationTest implements TestCase {
                 new BridgeWordService(),
                 new NewTextGenerator(new BridgeWordService(), new Random(0)),
                 new ShortestPathService(),
-                new PageRankService()
+                new PageRankService(),
+                new RandomWalkService(new Random(0), Path.of("out", "pagerank-random-walk.txt"))
         );
         application.loadGraph(Path.of("src", "test", "resources", "sample.txt"));
 
@@ -36,4 +38,3 @@ public class PageRankIntegrationTest implements TestCase {
         Assert.nearlyEquals(0.24, score, 0.05, "Application should compute stable PageRank values.");
     }
 }
-
