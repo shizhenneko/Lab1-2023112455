@@ -88,7 +88,8 @@ public class TextGraphApplication {
     }
 
     public void showDirectedGraph(DirectedGraph directedGraph) {
-        System.out.println(graphRenderer.render(directedGraph));
+        Path imagePath = graphRenderer.render(directedGraph);
+        System.out.println("Directed graph image saved to: " + imagePath);
     }
 
     public String queryBridgeWords(String word1, String word2) {
