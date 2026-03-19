@@ -13,7 +13,9 @@ public class TestMain {
                 new NewTextGeneratorTest(),
                 new BridgeIntegrationTest(),
                 new ShortestPathServiceTest(),
-                new ShortestPathIntegrationTest()
+                new ShortestPathIntegrationTest(),
+                new PageRankServiceTest(),
+                new PageRankIntegrationTest()
         );
 
         int passed = 0;

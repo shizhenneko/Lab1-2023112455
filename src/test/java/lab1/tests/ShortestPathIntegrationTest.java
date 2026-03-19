@@ -5,6 +5,7 @@ import lab1.io.TextFileLoader;
 import lab1.service.BridgeWordService;
 import lab1.service.GraphRenderer;
 import lab1.service.NewTextGenerator;
+import lab1.service.PageRankService;
 import lab1.service.ShortestPathService;
 import lab1.service.TextGraphService;
 
@@ -25,7 +26,8 @@ public class ShortestPathIntegrationTest implements TestCase {
                 new GraphRenderer(),
                 new BridgeWordService(),
                 new NewTextGenerator(new BridgeWordService(), new Random(0)),
-                new ShortestPathService()
+                new ShortestPathService(),
+                new PageRankService()
         );
         application.loadGraph(Path.of("src", "test", "resources", "sample.txt"));
 

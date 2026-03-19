@@ -17,5 +17,10 @@ public final class Assert {
             throw new AssertionError(message);
         }
     }
-}
 
+    public static void nearlyEquals(double expected, double actual, double tolerance, String message) {
+        if (Math.abs(expected - actual) > tolerance) {
+            throw new AssertionError(message + " Expected: " + expected + ", actual: " + actual);
+        }
+    }
+}

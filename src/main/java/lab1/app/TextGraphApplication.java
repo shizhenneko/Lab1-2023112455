@@ -5,6 +5,7 @@ import lab1.io.TextFileLoader;
 import lab1.service.BridgeWordService;
 import lab1.service.GraphRenderer;
 import lab1.service.NewTextGenerator;
+import lab1.service.PageRankService;
 import lab1.service.ShortestPathService;
 import lab1.service.TextGraphService;
 
@@ -20,6 +21,7 @@ public class TextGraphApplication {
     private final BridgeWordService bridgeWordService;
     private final NewTextGenerator newTextGenerator;
     private final ShortestPathService shortestPathService;
+    private final PageRankService pageRankService;
     private DirectedGraph graph;
 
     public TextGraphApplication() {
@@ -29,7 +31,8 @@ public class TextGraphApplication {
                 new GraphRenderer(),
                 new BridgeWordService(),
                 new NewTextGenerator(new BridgeWordService(), new Random()),
-                new ShortestPathService()
+                new ShortestPathService(),
+                new PageRankService()
         );
     }
 
@@ -39,7 +42,8 @@ public class TextGraphApplication {
             GraphRenderer graphRenderer,
             BridgeWordService bridgeWordService,
             NewTextGenerator newTextGenerator,
-            ShortestPathService shortestPathService
+            ShortestPathService shortestPathService,
+            PageRankService pageRankService
     ) {
         this.graphService = graphService;
         this.fileLoader = fileLoader;
@@ -47,6 +51,7 @@ public class TextGraphApplication {
         this.bridgeWordService = bridgeWordService;
         this.newTextGenerator = newTextGenerator;
         this.shortestPathService = shortestPathService;
+        this.pageRankService = pageRankService;
     }
 
     public static void main(String[] args) {
@@ -95,7 +100,7 @@ public class TextGraphApplication {
     }
 
     public Double calPageRank(String word) {
-        throw new UnsupportedOperationException("Stage 6 not implemented yet.");
+        return pageRankService.calculatePageRank(graph, word);
     }
 
     public String randomWalk() {
