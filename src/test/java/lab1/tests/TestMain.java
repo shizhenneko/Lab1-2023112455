@@ -8,7 +8,10 @@ public class TestMain {
                 new TextNormalizerTest(),
                 new GraphBuilderTest(),
                 new GraphRendererTest(),
-                new Stage1IntegrationTest()
+                new Stage1IntegrationTest(),
+                new BridgeWordServiceTest(),
+                new NewTextGeneratorTest(),
+                new BridgeIntegrationTest()
         );
 
         int passed = 0;

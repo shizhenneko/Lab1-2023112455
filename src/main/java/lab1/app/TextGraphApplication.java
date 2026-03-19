@@ -2,27 +2,46 @@ package lab1.app;
 
 import lab1.graph.DirectedGraph;
 import lab1.io.TextFileLoader;
+import lab1.service.BridgeWordService;
 import lab1.service.GraphRenderer;
+import lab1.service.NewTextGenerator;
 import lab1.service.TextGraphService;
 
 import java.io.IOException;
 import java.nio.file.Path;
+import java.util.Random;
 import java.util.Scanner;
 
 public class TextGraphApplication {
     private final TextGraphService graphService;
     private final TextFileLoader fileLoader;
     private final GraphRenderer graphRenderer;
+    private final BridgeWordService bridgeWordService;
+    private final NewTextGenerator newTextGenerator;
     private DirectedGraph graph;
 
     public TextGraphApplication() {
-        this(new TextGraphService(), new TextFileLoader(), new GraphRenderer());
+        this(
+                new TextGraphService(),
+                new TextFileLoader(),
+                new GraphRenderer(),
+                new BridgeWordService(),
+                new NewTextGenerator(new BridgeWordService(), new Random())
+        );
     }
 
-    public TextGraphApplication(TextGraphService graphService, TextFileLoader fileLoader, GraphRenderer graphRenderer) {
+    public TextGraphApplication(
+            TextGraphService graphService,
+            TextFileLoader fileLoader,
+            GraphRenderer graphRenderer,
+            BridgeWordService bridgeWordService,
+            NewTextGenerator newTextGenerator
+    ) {
         this.graphService = graphService;
         this.fileLoader = fileLoader;
         this.graphRenderer = graphRenderer;
+        this.bridgeWordService = bridgeWordService;
+        this.newTextGenerator = newTextGenerator;
     }
 
     public static void main(String[] args) {
@@ -59,11 +78,11 @@ public class TextGraphApplication {
     }
 
     public String queryBridgeWords(String word1, String word2) {
-        throw new UnsupportedOperationException("Stage 3 not implemented yet.");
+        return bridgeWordService.queryBridgeWords(graph, word1, word2);
     }
 
     public String generateNewText(String inputText) {
-        throw new UnsupportedOperationException("Stage 4 not implemented yet.");
+        return newTextGenerator.generate(graph, inputText);
     }
 
     public String calcShortestPath(String word1, String word2) {
