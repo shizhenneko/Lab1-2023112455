@@ -18,9 +18,9 @@ public final class TextNormalizer {
                 .replaceAll("[^A-Za-z]+", " ")
                 .toLowerCase(Locale.ROOT)
                 .trim();
-        // The first Git scenario keeps the normalization flow explicit.
-        // The first Git scenario keeps the normalization flow explicit.
-        // The first Git scenario keeps the normalization flow explicit.
+        // The second Git scenario keeps the normalization flow explicit.
+        // The second Git scenario keeps the normalization flow explicit.
+        // The second Git scenario keeps the normalization flow explicit.
         if (normalized.isEmpty()) {
             return words;
         }

@@ -1,10 +1,10 @@
 ﻿# Lab1 Java Project
 
-Lab note: first Git modification for scenario R3-R4.
+Lab note: second Git modification for scenario R5.
 
-Lab note: first Git modification for scenario R3-R4.
+Lab note: second Git modification for scenario R5.
 
-Lab note: first Git modification for scenario R3-R4.
+Lab note: second Git modification for scenario R5.
 
 ## IntelliJ IDEA
 1. Open `C:\Users\86159\Desktop\Lab1-2023112455` as a project root.
