@@ -1,4 +1,4 @@
-﻿# Lab1 Java Project
+# Lab1 Java Project - B1 branch
 
 Lab note: second Git modification for scenario R5.
 
