@@ -1,8 +1,4 @@
-﻿# Lab1 Java Project
-
-Lab note: second Git modification for scenario R5.
-
-Lab note: second Git modification for scenario R5.
+# Lab1 Java Project - B2 branch
 
 Lab note: second Git modification for scenario R5.
 
@@ -23,6 +19,10 @@ Lab note: second Git modification for scenario R5.
 - `src/test/java/lab1/tests`: unit and integration tests
 - `src/test/resources`: sample input files
 - `scripts`: PowerShell compile/test scripts
+
+## Git Lab Notes
+- B2 keeps its own documentation change before the final student merge.
+- This branch stays separate until it is merged into the student-id branch.
 
 ## Command Line
 ```powershell

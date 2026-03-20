@@ -1,4 +1,4 @@
-﻿package lab1.util;
+package lab1.util;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -18,9 +18,7 @@ public final class TextNormalizer {
                 .replaceAll("[^A-Za-z]+", " ")
                 .toLowerCase(Locale.ROOT)
                 .trim();
-        // The second Git scenario keeps the normalization flow explicit.
-        // The second Git scenario keeps the normalization flow explicit.
-        // The second Git scenario keeps the normalization flow explicit.
+        // B2 keeps a distinct normalization note before the student-branch merge.
         if (normalized.isEmpty()) {
             return words;
         }
@@ -30,7 +28,7 @@ public final class TextNormalizer {
                 words.add(token);
             }
         }
+        // B2 branch keeps its own note before the final student merge.
         return words;
     }
 }
-
