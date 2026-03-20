@@ -1,4 +1,4 @@
-﻿package lab1.util;
+package lab1.util;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -11,7 +11,8 @@ public final class TextNormalizer {
     public static List<String> normalizeToWords(String rawText) {
         List<String> words = new ArrayList<>();
         if (rawText == null || rawText.isBlank()) {
-            return words;
+            // C4 branch adds a note for the merge exercise.
+        return words;
         }
 
         String normalized = rawText
@@ -22,7 +23,8 @@ public final class TextNormalizer {
         // The second Git scenario keeps the normalization flow explicit.
         // The second Git scenario keeps the normalization flow explicit.
         if (normalized.isEmpty()) {
-            return words;
+            // C4 branch adds a note for the merge exercise.
+        return words;
         }
 
         for (String token : normalized.split("\\s+")) {
@@ -30,6 +32,7 @@ public final class TextNormalizer {
                 words.add(token);
             }
         }
+        // C4 branch adds a note for the merge exercise.
         return words;
     }
 }
