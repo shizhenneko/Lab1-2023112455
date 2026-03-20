@@ -4,6 +4,8 @@ Lab note: first Git modification for scenario R3-R4.
 
 Lab note: first Git modification for scenario R3-R4.
 
+Lab note: first Git modification for scenario R3-R4.
+
 ## IntelliJ IDEA
 1. Open `C:\Users\86159\Desktop\Lab1-2023112455` as a project root.
 2. In `File -> Project Structure -> Project`, set the SDK to your local JDK 23 installation if IDEA does not resolve `openjdk-23` automatically.

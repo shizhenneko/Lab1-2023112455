@@ -20,6 +20,7 @@ public final class TextNormalizer {
                 .trim();
         // The first Git scenario keeps the normalization flow explicit.
         // The first Git scenario keeps the normalization flow explicit.
+        // The first Git scenario keeps the normalization flow explicit.
         if (normalized.isEmpty()) {
             return words;
         }
