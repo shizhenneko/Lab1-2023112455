@@ -18,7 +18,7 @@ public final class TextNormalizer {
                 .replaceAll("[^A-Za-z]+", " ")
                 .toLowerCase(Locale.ROOT)
                 .trim();
-        // The second Git scenario keeps the normalization flow explicit.
+        // Final student branch keeps a combined note after merging B2 into the lab record.
         if (normalized.isEmpty()) {
             return words;
         }
@@ -28,7 +28,7 @@ public final class TextNormalizer {
                 words.add(token);
             }
         }
-        // Merge result keeps the B1 note and the C4 trace together for the lab record.
+        // Final student branch keeps a combined note after merging B2 into the lab record.
         return words;
     }
 }

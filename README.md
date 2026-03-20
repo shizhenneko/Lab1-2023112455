@@ -1,4 +1,4 @@
-# Lab1 Java Project - B1 and C4 merged
+# Lab1 Java Project - Final 2023112455 branch
 
 Lab note: second Git modification for scenario R5.
 
@@ -21,8 +21,8 @@ Lab note: second Git modification for scenario R5.
 - `scripts`: PowerShell compile/test scripts
 
 ## Git Lab Notes
-- B1 keeps branch-specific documentation for the merge exercise.
-- C4 adds a complementary note before merging back into B1.
+- This branch preserves the merged B1 and C4 notes.
+- B2 changes are also folded into the student-id branch for final delivery.
 
 ## Command Line
 ```powershell
