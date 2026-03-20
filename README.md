@@ -1,8 +1,4 @@
-# Lab1 Java Project - B1 branch
-
-Lab note: second Git modification for scenario R5.
-
-Lab note: second Git modification for scenario R5.
+# Lab1 Java Project - B1 and C4 merged
 
 Lab note: second Git modification for scenario R5.
 
@@ -23,6 +19,10 @@ Lab note: second Git modification for scenario R5.
 - `src/test/java/lab1/tests`: unit and integration tests
 - `src/test/resources`: sample input files
 - `scripts`: PowerShell compile/test scripts
+
+## Git Lab Notes
+- B1 keeps branch-specific documentation for the merge exercise.
+- C4 adds a complementary note before merging back into B1.
 
 ## Command Line
 ```powershell

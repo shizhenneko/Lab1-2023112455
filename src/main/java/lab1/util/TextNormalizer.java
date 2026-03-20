@@ -11,8 +11,7 @@ public final class TextNormalizer {
     public static List<String> normalizeToWords(String rawText) {
         List<String> words = new ArrayList<>();
         if (rawText == null || rawText.isBlank()) {
-            // B1 branch records a different note for the merge exercise.
-        return words;
+            return words;
         }
 
         String normalized = rawText
@@ -20,11 +19,8 @@ public final class TextNormalizer {
                 .toLowerCase(Locale.ROOT)
                 .trim();
         // The second Git scenario keeps the normalization flow explicit.
-        // The second Git scenario keeps the normalization flow explicit.
-        // The second Git scenario keeps the normalization flow explicit.
         if (normalized.isEmpty()) {
-            // B1 branch records a different note for the merge exercise.
-        return words;
+            return words;
         }
 
         for (String token : normalized.split("\\s+")) {
@@ -32,8 +28,7 @@ public final class TextNormalizer {
                 words.add(token);
             }
         }
-        // B1 branch records a different note for the merge exercise.
+        // Merge result keeps the B1 note and the C4 trace together for the lab record.
         return words;
     }
 }
-
