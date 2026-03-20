@@ -1,0 +1,17 @@
+﻿=== 17_r6_merge_c4_into_b1 ===
+git show --no-patch --pretty=raw 1f02534
+commit 1f02534ff522262915ec9dbf889efe8ad005884f
+tree 6f20224aa25c0446697b37650954996061a58178
+parent 4e8bbabae24009e46a22e1c42d7666de9fe5a011
+parent 922c0a0911846b1d2d0d283713571805caf82170
+author shizhenneko <2814911309@qq.com> 1773982648 +0800
+committer shizhenneko <2814911309@qq.com> 1773982648 +0800
+
+    Merge C4 into B1 with manual conflict resolution
+
+git log --oneline --decorate -5 B1
+1f02534 (B1) Merge C4 into B1 with manual conflict resolution
+4e8bbab B1 updates README and TextNormalizer
+922c0a0 C4 updates README and TextNormalizer
+e2b3c25 (origin/master, master) Prepare branch management baseline
+dba4e28 Record first manual edit

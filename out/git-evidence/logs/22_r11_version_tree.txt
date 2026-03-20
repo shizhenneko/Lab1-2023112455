@@ -1,0 +1,14 @@
+﻿=== 22_r11_version_tree ===
+git log --graph --oneline --decorate --all
+*   d6bbefe (HEAD -> 2023112455, origin/2023112455) Merge B2 into 2023112455 with manual resolution
+|\  
+| * c649cef (B2) B2 updates README and TextNormalizer
+* |   1f02534 (B1) Merge C4 into B1 with manual conflict resolution
+|\ \  
+| * | 922c0a0 C4 updates README and TextNormalizer
+| |/  
+* / 4e8bbab B1 updates README and TextNormalizer
+|/  
+* e2b3c25 (origin/master, master) Prepare branch management baseline
+* dba4e28 Record first manual edit
+* 942ec8a Initial Lab1 source import

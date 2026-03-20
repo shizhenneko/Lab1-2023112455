@@ -1,0 +1,8 @@
+﻿=== 19_r8_branch_merge_status ===
+git branch --merged
+* B1
+  master
+
+git branch --no-merged
+  2023112455
+  B2

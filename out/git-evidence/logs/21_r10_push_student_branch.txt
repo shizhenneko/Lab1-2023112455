@@ -1,0 +1,7 @@
+﻿=== 21_r10_push_student_branch ===
+git push -u origin 2023112455
+branch '2023112455' set up to track 'origin/2023112455'.
+Everything up-to-date
+
+git status --short --branch
+## 2023112455...origin/2023112455

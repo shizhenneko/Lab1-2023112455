@@ -1,0 +1,18 @@
+﻿=== 20_r9_merge_unmerged_into_student_branch ===
+git show --no-patch --pretty=raw d6bbefe
+commit d6bbefed79d53f0c45cad934e1189c407dc5d174
+tree 0fe52af8285b51e206dc077fc1e6b538309f9019
+parent 1f02534ff522262915ec9dbf889efe8ad005884f
+parent c649cef84cce0e6c3f5178b892f7787fa93833fd
+author shizhenneko <2814911309@qq.com> 1773982917 +0800
+committer shizhenneko <2814911309@qq.com> 1773982917 +0800
+
+    Merge B2 into 2023112455 with manual resolution
+
+git branch -a
+* 2023112455
+  B1
+  B2
+  master
+  remotes/origin/2023112455
+  remotes/origin/master

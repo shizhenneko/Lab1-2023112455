@@ -1,0 +1,6 @@
+﻿=== 18_r7_commit_on_b2 ===
+git show --stat --oneline c649cef
+c649cef B2 updates README and TextNormalizer
+ README.md                                   | 10 +++++-----
+ src/main/java/lab1/util/TextNormalizer.java |  8 +++-----
+ 2 files changed, 8 insertions(+), 10 deletions(-)
